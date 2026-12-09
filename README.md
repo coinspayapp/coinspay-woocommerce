@@ -6,7 +6,7 @@ Accept cryptocurrency payments in your WooCommerce store through the CoinsPay se
 
 | | Minimum | Tested up to |
 |---|---|---|
-| WordPress | 4.7 | 7.1 |
+| WordPress | 4.7 | 7.2 |
 | WooCommerce | 3.0 | 11.3 |
 | PHP | 7.0 | 8.5 |
 
@@ -34,7 +34,7 @@ USD, EUR, GBP, AED, CNY, JPY, RUB, TRY and the other currencies CoinsPay accepts
 - If a payment no longer matches the order total, or arrives for an order the store has cancelled, the order goes on hold with a note for you to review.
 - Webhooks are signed and checked. If one does not arrive, the plugin asks CoinsPay about open invoices every few minutes.
 - Classic checkout and the Cart and Checkout blocks are supported, and so is High-Performance Order Storage.
-- Strings are in English; translations come from translate.wordpress.org once the plugin is in the WordPress.org directory.
+- Strings are in English; translations come from translate.wordpress.org.
 
 ### Why CoinsPay
 
@@ -44,8 +44,12 @@ The fee is as low as 0.3% of each payout: the rate goes down as the monthly turn
 
 ## Installation
 
+The plugin is in the WordPress.org directory: [wordpress.org/plugins/coins-auto-pay](https://wordpress.org/plugins/coins-auto-pay/). In WordPress open Plugins → Add New Plugin, search for "Coins Auto Pay", install and activate it. WordPress then offers its updates like for any other plugin.
+
+Or install it from an archive:
+
 1. Get the plugin archive `coins-auto-pay-<version>.zip` from the releases of this repository, or build it yourself (see [Building](#building)).
-2. In WordPress open Plugins → Add New → Upload Plugin, upload the archive and activate the plugin.
+2. In WordPress open Plugins → Add New Plugin → Upload Plugin, upload the archive and activate the plugin.
 
 ## Configuration
 
@@ -117,6 +121,11 @@ docker run --rm -v "$P:/app" -w /app --entrypoint php composer:2 bin/build.php
 ```
 
 ## Changelog
+
+### 0.3.2
+
+- The plugin is in the WordPress.org directory. The plugin header now has the plugin page and the author site (Plugin URI, Author URI), and the readme links to coinspay.app. The code is the same as in 0.3.1.
+- Tested with WordPress 7.2 and WooCommerce 11.3.1.
 
 ### 0.3.1
 

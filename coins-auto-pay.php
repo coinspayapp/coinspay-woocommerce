@@ -1,12 +1,14 @@
 <?php
 /**
  * Plugin Name:          Coins Auto Pay – Crypto Payment Gateway for WooCommerce
+ * Plugin URI:           https://coinspay.app/plugins/woocommerce
  * Description:          Accept cryptocurrency in WooCommerce through the CoinsPay service: the buyer picks a coin and a network on the CoinsPay payment page, and the order is marked paid on its own.
- * Version:              0.3.1
+ * Version:              0.3.2
  * Requires at least:    4.7
  * Requires PHP:         7.0
  * Requires Plugins:     woocommerce
  * Author:               CoinsPay
+ * Author URI:           https://coinspay.app
  * License:              GPL-2.0-or-later
  * License URI:          https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:          coins-auto-pay
@@ -24,7 +26,7 @@ if ( defined( 'COINSPAY_WC_VERSION' ) ) {
 	return;
 }
 
-define( 'COINSPAY_WC_VERSION', '0.3.1' );
+define( 'COINSPAY_WC_VERSION', '0.3.2' );
 define( 'COINSPAY_WC_FILE', __FILE__ );
 define( 'COINSPAY_WC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'COINSPAY_WC_MIN_WC', '3.0' );

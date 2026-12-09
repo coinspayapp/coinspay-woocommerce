@@ -2,6 +2,9 @@
 # turns it into languages/coins-auto-pay-ru_RU.po from the .pot.
 RU = {
     "Coins Auto Pay – Crypto Payment Gateway for WooCommerce": "Coins Auto Pay – платёжный шлюз криптовалют для WooCommerce",
+    # Plugin URI and Author URI: the Russian pages of the site.
+    "https://coinspay.app/plugins/woocommerce": "https://coinspay.app/ru/plugins/woocommerce",
+    "https://coinspay.app": "https://coinspay.app/ru",
     "Accept cryptocurrency in WooCommerce through the CoinsPay service: the buyer picks a coin and a network on the CoinsPay payment page, and the order is marked paid on its own.":
         "Приём криптовалюты в WooCommerce через сервис CoinsPay: покупатель выбирает монету и сеть на странице оплаты CoinsPay, а заказ сам отмечается оплаченным.",
     "CoinsPay": "CoinsPay",

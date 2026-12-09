@@ -15,6 +15,11 @@ msgstr ""
 msgid "Coins Auto Pay – Crypto Payment Gateway for WooCommerce"
 msgstr "Coins Auto Pay – платёжный шлюз криптовалют для WooCommerce"
 
+#. Plugin URI of the plugin
+#: coins-auto-pay.php
+msgid "https://coinspay.app/plugins/woocommerce"
+msgstr "https://coinspay.app/ru/plugins/woocommerce"
+
 #. Description of the plugin
 #: coins-auto-pay.php
 msgid "Accept cryptocurrency in WooCommerce through the CoinsPay service: the buyer picks a coin and a network on the CoinsPay payment page, and the order is marked paid on its own."
@@ -26,6 +31,11 @@ msgstr "Приём криптовалюты в WooCommerce через серви
 #: src/Gateway.php:27
 msgid "CoinsPay"
 msgstr "CoinsPay"
+
+#. Author URI of the plugin
+#: coins-auto-pay.php
+msgid "https://coinspay.app"
+msgstr "https://coinspay.app/ru"
 
 #: src/Admin/ConnectionCheck.php:51
 msgid "Checking…"

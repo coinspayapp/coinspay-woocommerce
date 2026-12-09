@@ -2,11 +2,11 @@
 Contributors: coinspay
 Tags: crypto, cryptocurrency, payments, usdt, bitcoin
 Requires at least: 4.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
 WC requires at least: 3.0
 WC tested up to: 11.3
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Accept USDT, BTC, ETH and other coins in WooCommerce. The buyer pays on the Coin
 
 == Description ==
 
-Coins Auto Pay adds a "Cryptocurrency" payment method to your store and connects it to CoinsPay, a crypto payment service at coinspay.app.
+Coins Auto Pay adds a "Cryptocurrency" payment method to your store and connects it to CoinsPay, a crypto payment service at [coinspay.app](https://coinspay.app).
 
 * At checkout the buyer chooses the method and goes to the CoinsPay payment page.
 * There the buyer picks a coin and a network: USDT and USDC on TRON, Ethereum, BNB Smart Chain and Solana, Bitcoin, Litecoin, ETH, BNB, TRX, SOL and more.
@@ -33,7 +33,7 @@ What the plugin handles:
 * WooCommerce 3.0 and newer, WordPress 4.7 and newer, PHP 7.0 to 8.5.
 * English; other languages come from translate.wordpress.org.
 
-You need a CoinsPay account and a shop in it.
+You need a CoinsPay account and a shop in it: sign up at [coinspay.app](https://coinspay.app). The setup steps are also on the [plugin page at coinspay.app](https://coinspay.app/plugins/woocommerce).
 
 WooCommerce is a trademark of Automattic Inc. This plugin is made by CoinsPay and is not affiliated with or endorsed by Automattic.
 
@@ -89,6 +89,10 @@ Use a separate CoinsPay shop for staging: a shop has one webhook, and its events
 5. The plugin settings with the connection check.
 
 == Changelog ==
+
+= 0.3.2 =
+* Tested with WordPress 7.2 and WooCommerce 11.3.1.
+* The plugin header has the plugin page and the author site, and the description links to coinspay.app. The code is the same as in 0.3.1.
 
 = 0.3.1 =
 * The webhook receiver takes only an event type of the CoinsPay format and an invoice id that is a UUID; any other event is refused before it reaches the API or the log. Log lines are written as plain text.
